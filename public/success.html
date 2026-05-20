@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Success</title>
+</head>
+<body>
+
+    <h1>Payment Successful</h1>
+
+    <h3 id="paymentId"></h3>
+    <h3 id="orderId"></h3>
+    <h3 id="amount"></h3>
+
+
+    <a href="/">Go To HomePage</a>
+
+    <script>
+
+        const params = new URLSearchParams(
+            window.location.search
+        );
+
+
+        const paymentId = params.get("paymentId")
+        const orderId = params.get("orderId");
+        const amount = params.get("amount");
+
+
+        document.getElementById("paymentId").innerText = "paymentId: " + paymentId;
+
+        document.getElementById("orderId").innerText = "orderId: " + orderId;
+
+        document.getElementById("amount").innerText = "amount: " + amount;
+
+
+    </script>
+    
+</body>
+</html>
